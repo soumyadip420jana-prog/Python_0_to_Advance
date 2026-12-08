@@ -15,7 +15,8 @@ reverseDict={1:"Snake",-1:"Water",0:"Gun"}
 
 you=youDict[youstr]
 
-print(f"You choose{reverseDict[you]}\n Computer Choose{reverseDict[computer]}")
+print("You choose:", reverseDict[you])
+print("Computer Choose:", reverseDict[computer])
 
 
 if(computer == you):
